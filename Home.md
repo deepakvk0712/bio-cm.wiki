@@ -10,6 +10,20 @@
 1. This is a library provided in python used to automatically generate missing values collected in our dataset.
 2. This can be installed by following the instructions given at [GWGEN](https://arve-research.github.io/gwgen/install.html)
 
+### Supporting Libraries used in code
+
+1. csv
+2. os
+3. shutil
+4. ssl
+5. zipfile
+6. urlopen
+7. geopy.distance
+8. meteostat
+9. BytesIO
+
+
+
 
 
 
