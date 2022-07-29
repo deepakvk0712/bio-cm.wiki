@@ -29,9 +29,9 @@
 
 Following are the commands to install dependencies:
 
-python3 -m pip install requests
-python3 -m pip install pandas
-python3 -m pip install geopy
+1. python3 -m pip install requests
+2. python3 -m pip install pandas
+3. python3 -m pip install geopy
 
 If any other dependencies are needed it should be installed by checking online.
 
