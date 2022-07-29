@@ -21,6 +21,19 @@
 7. geopy.distance
 8. meteostat
 9. BytesIO
+10. date, datetime, timedelta
+11. matplotlib.pyplot
+12. numpy
+13. pandas
+14. requests
+
+Following are the commands to install dependencies:
+
+python3 -m pip install requests
+python3 -m pip install pandas
+python3 -m pip install geopy
+
+If any other dependencies are needed it should be installed by checking online.
 
 
 
