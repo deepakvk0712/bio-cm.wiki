@@ -10,7 +10,12 @@ The different sources from which we collected data are:
 
 ### How to generate the .WTH file in DSSAT using our own collected data in Excel file
 
-1. Open the DSSAT software and 
+1. Open DSSAT and go to weather data under tools section
+2. Then open New Station and select Input or import raw weather data and save as a new station and click Go
+3. Then import the csv file(without column name) and give the column name manually at the top accordingly and give station name, latitude and longitude and l click on save. 
+4. In the pop up select the options needed and click on OK and save station under file.
+5. The .WTH file can now be seen inside weather folder present in DSSAT48 folder 
+
 
 
 ### Collecting data automatically by giving following input
